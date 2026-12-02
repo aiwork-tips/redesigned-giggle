@@ -2,12 +2,23 @@
   "schema_version": 1,
   "source": "publisher_rss",
   "signal_type": "overseas_editorial_product_mention",
-  "generated_at": "2026-11-30T19:40:58.190696+00:00",
+  "generated_at": "2026-12-02T03:28:21.912704+00:00",
   "checked_sources": [
     "Nintendo Life",
     "Time Extension"
   ],
   "failed_sources": [],
-  "articles": [],
+  "articles": [
+    {
+      "id": "time_extension_0",
+      "product_name": "スーパーファミコン",
+      "term": "Super Famicom Japanese game",
+      "article_title": "SNES RPGs Lufia & Lufia II: The Sinistrals Saga Return April 2027, Physical Editions Confirmed",
+      "article_url": "https://www.timeextension.com/news/2026/12/snes-rpgs-lufia-and-lufia-ii-the-sinistrals-saga-return-april-2027-physical-editions-confirmed",
+      "publisher": "Time Extension",
+      "published_at": "2026-12-01T15:30:00+00:00",
+      "signal_type": "overseas_editorial_product_mention"
+    }
+  ],
   "notice": "Overseas retro-game press RSS mentions; NOT sales or proof of a profitable Japanese export. Follow each original article and verify eBay sold prices."
 }
