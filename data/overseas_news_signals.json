@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "publisher_rss",
   "signal_type": "overseas_editorial_product_mention",
-  "generated_at": "2026-12-02T03:28:21.912704+00:00",
+  "generated_at": "2026-12-03T08:09:56.771418+00:00",
   "checked_sources": [
     "Nintendo Life",
     "Time Extension"
@@ -13,10 +13,10 @@
       "id": "time_extension_0",
       "product_name": "スーパーファミコン",
       "term": "Super Famicom Japanese game",
-      "article_title": "SNES RPGs Lufia & Lufia II: The Sinistrals Saga Return April 2027, Physical Editions Confirmed",
-      "article_url": "https://www.timeextension.com/news/2026/12/snes-rpgs-lufia-and-lufia-ii-the-sinistrals-saga-return-april-2027-physical-editions-confirmed",
+      "article_title": "SuperStation Creator Taki Udon Further Teases Upcoming 4K FPGA SNES Console",
+      "article_url": "https://www.timeextension.com/news/2026/12/superstation-creator-taki-udon-further-teases-upcoming-4k-fpga-snes-console",
       "publisher": "Time Extension",
-      "published_at": "2026-12-01T15:30:00+00:00",
+      "published_at": "2026-12-02T15:55:00+00:00",
       "signal_type": "overseas_editorial_product_mention"
     }
   ],
