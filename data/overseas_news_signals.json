@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "publisher_rss",
   "signal_type": "overseas_editorial_product_mention",
-  "generated_at": "2026-12-04T15:18:10.317802+00:00",
+  "generated_at": "2026-12-05T15:54:21.312035+00:00",
   "checked_sources": [
     "Nintendo Life",
     "Time Extension"
@@ -11,22 +11,22 @@
   "articles": [
     {
       "id": "time_extension_0",
+      "product_name": "ファミコン",
+      "term": "Nintendo Famicom Japanese game",
+      "article_title": "Data East's Ballistic NES Blaster Heavy Barrel Wages War on the Console Archives",
+      "article_url": "https://www.timeextension.com/news/2026/12/data-easts-ballistic-nes-blaster-heavy-barrel-wages-war-on-the-console-archives",
+      "publisher": "Time Extension",
+      "published_at": "2026-12-05T10:00:00+00:00",
+      "signal_type": "overseas_editorial_product_mention"
+    },
+    {
+      "id": "time_extension_1",
       "product_name": "NEOGEO",
       "term": "SNK Neo Geo Japanese game",
       "article_title": "Evercade's Next Two Carts Are Entries in the Neo Geo Arcade and Indie Heroes Series",
       "article_url": "https://www.timeextension.com/news/2026/12/evercades-next-two-carts-are-entries-in-the-neo-geo-arcade-and-indie-heroes-series",
       "publisher": "Time Extension",
       "published_at": "2026-12-03T09:00:00+00:00",
-      "signal_type": "overseas_editorial_product_mention"
-    },
-    {
-      "id": "time_extension_1",
-      "product_name": "スーパーファミコン",
-      "term": "Super Famicom Japanese game",
-      "article_title": "SuperStation Creator Taki Udon Further Teases Upcoming 4K FPGA SNES Console",
-      "article_url": "https://www.timeextension.com/news/2026/12/superstation-creator-taki-udon-further-teases-upcoming-4k-fpga-snes-console",
-      "publisher": "Time Extension",
-      "published_at": "2026-12-02T15:55:00+00:00",
       "signal_type": "overseas_editorial_product_mention"
     }
   ],
