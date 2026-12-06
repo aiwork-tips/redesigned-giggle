@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "publisher_rss",
   "signal_type": "overseas_editorial_product_mention",
-  "generated_at": "2026-12-05T15:54:21.312035+00:00",
+  "generated_at": "2026-12-06T15:55:58.042159+00:00",
   "checked_sources": [
     "Nintendo Life",
     "Time Extension"
@@ -17,16 +17,6 @@
       "article_url": "https://www.timeextension.com/news/2026/12/data-easts-ballistic-nes-blaster-heavy-barrel-wages-war-on-the-console-archives",
       "publisher": "Time Extension",
       "published_at": "2026-12-05T10:00:00+00:00",
-      "signal_type": "overseas_editorial_product_mention"
-    },
-    {
-      "id": "time_extension_1",
-      "product_name": "NEOGEO",
-      "term": "SNK Neo Geo Japanese game",
-      "article_title": "Evercade's Next Two Carts Are Entries in the Neo Geo Arcade and Indie Heroes Series",
-      "article_url": "https://www.timeextension.com/news/2026/12/evercades-next-two-carts-are-entries-in-the-neo-geo-arcade-and-indie-heroes-series",
-      "publisher": "Time Extension",
-      "published_at": "2026-12-03T09:00:00+00:00",
       "signal_type": "overseas_editorial_product_mention"
     }
   ],
