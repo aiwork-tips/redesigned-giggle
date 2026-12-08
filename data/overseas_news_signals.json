@@ -2,23 +2,12 @@
   "schema_version": 1,
   "source": "publisher_rss",
   "signal_type": "overseas_editorial_product_mention",
-  "generated_at": "2026-12-07T20:09:09.996380+00:00",
+  "generated_at": "2026-12-08T18:59:37.191869+00:00",
   "checked_sources": [
     "Nintendo Life",
     "Time Extension"
   ],
   "failed_sources": [],
-  "articles": [
-    {
-      "id": "time_extension_0",
-      "product_name": "ファミコン",
-      "term": "Nintendo Famicom Japanese game",
-      "article_title": "Data East's Ballistic NES Blaster Heavy Barrel Wages War on the Console Archives",
-      "article_url": "https://www.timeextension.com/news/2026/12/data-easts-ballistic-nes-blaster-heavy-barrel-wages-war-on-the-console-archives",
-      "publisher": "Time Extension",
-      "published_at": "2026-12-05T10:00:00+00:00",
-      "signal_type": "overseas_editorial_product_mention"
-    }
-  ],
+  "articles": [],
   "notice": "Overseas retro-game press RSS mentions; NOT sales or proof of a profitable Japanese export. Follow each original article and verify eBay sold prices."
 }
