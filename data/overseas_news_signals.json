@@ -2,12 +2,23 @@
   "schema_version": 1,
   "source": "publisher_rss",
   "signal_type": "overseas_editorial_product_mention",
-  "generated_at": "2026-12-08T18:59:37.191869+00:00",
+  "generated_at": "2026-12-09T21:38:30.283605+00:00",
   "checked_sources": [
     "Nintendo Life",
     "Time Extension"
   ],
   "failed_sources": [],
-  "articles": [],
+  "articles": [
+    {
+      "id": "time_extension_0",
+      "product_name": "NINTENDO64",
+      "term": "Nintendo 64 Japanese",
+      "article_title": "Rare's Tim Stamper Hosts Full Playthrough of Cancelled N64 Game Twelve Tales: Conker 64",
+      "article_url": "https://www.timeextension.com/news/2026/12/rares-tim-stamper-hosts-full-playthrough-of-cancelled-n64-game-twelve-tales-conker-64",
+      "publisher": "Time Extension",
+      "published_at": "2026-12-09T19:15:00+00:00",
+      "signal_type": "overseas_editorial_product_mention"
+    }
+  ],
   "notice": "Overseas retro-game press RSS mentions; NOT sales or proof of a profitable Japanese export. Follow each original article and verify eBay sold prices."
 }
