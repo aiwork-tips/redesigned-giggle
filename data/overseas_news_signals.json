@@ -2,12 +2,23 @@
   "schema_version": 1,
   "source": "publisher_rss",
   "signal_type": "overseas_editorial_product_mention",
-  "generated_at": "2026-12-12T22:40:59.512080+00:00",
+  "generated_at": "2026-12-13T22:11:11.378027+00:00",
   "checked_sources": [
     "Nintendo Life",
     "Time Extension"
   ],
   "failed_sources": [],
-  "articles": [],
+  "articles": [
+    {
+      "id": "time_extension_0",
+      "product_name": "ファミコン",
+      "term": "Nintendo Famicom Japanese game",
+      "article_title": "Legz Akimbo: 1983 NES Release Front Line Waddles into the Console Archives",
+      "article_url": "https://www.timeextension.com/news/2026/12/legz-akimbo-1983-nes-release-front-line-waddles-into-the-console-archives",
+      "publisher": "Time Extension",
+      "published_at": "2026-12-13T14:00:00+00:00",
+      "signal_type": "overseas_editorial_product_mention"
+    }
+  ],
   "notice": "Overseas retro-game press RSS mentions; NOT sales or proof of a profitable Japanese export. Follow each original article and verify eBay sold prices."
 }
