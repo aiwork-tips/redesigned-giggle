@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "publisher_rss",
   "signal_type": "overseas_editorial_product_mention",
-  "generated_at": "2026-12-17T13:42:59.133919+00:00",
+  "generated_at": "2026-12-18T13:17:29.776061+00:00",
   "checked_sources": [
     "Nintendo Life",
     "Time Extension"
@@ -11,6 +11,16 @@
   "articles": [
     {
       "id": "time_extension_0",
+      "product_name": "ファミコン",
+      "term": "Nintendo Famicom Japanese game",
+      "article_title": "Third 'Sunsoft Is Back!' Famicom Collection Announced, Inc. The Terminator Game That Never Was",
+      "article_url": "https://www.timeextension.com/news/2026/12/third-sunsoft-is-back-famicom-collection-announced-inc-the-terminator-game-that-never-was",
+      "publisher": "Time Extension",
+      "published_at": "2026-12-17T14:00:00+00:00",
+      "signal_type": "overseas_editorial_product_mention"
+    },
+    {
+      "id": "time_extension_1",
       "product_name": "ゲームボーイ",
       "term": "Nintendo Game Boy Japanese",
       "article_title": "Titus' 1994 Game Boy Adventure Monster Max Getting New Physical Release from Limited Run Games",
