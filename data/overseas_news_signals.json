@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "publisher_rss",
   "signal_type": "overseas_editorial_product_mention",
-  "generated_at": "2026-12-18T13:17:29.776061+00:00",
+  "generated_at": "2026-12-19T12:42:51.074447+00:00",
   "checked_sources": [
     "Nintendo Life",
     "Time Extension"
@@ -17,16 +17,6 @@
       "article_url": "https://www.timeextension.com/news/2026/12/third-sunsoft-is-back-famicom-collection-announced-inc-the-terminator-game-that-never-was",
       "publisher": "Time Extension",
       "published_at": "2026-12-17T14:00:00+00:00",
-      "signal_type": "overseas_editorial_product_mention"
-    },
-    {
-      "id": "time_extension_1",
-      "product_name": "ゲームボーイ",
-      "term": "Nintendo Game Boy Japanese",
-      "article_title": "Titus' 1994 Game Boy Adventure Monster Max Getting New Physical Release from Limited Run Games",
-      "article_url": "https://www.timeextension.com/news/2026/12/titus-1994-game-boy-adventure-monster-max-getting-new-physical-release-from-limited-run-games",
-      "publisher": "Time Extension",
-      "published_at": "2026-12-16T13:00:00+00:00",
       "signal_type": "overseas_editorial_product_mention"
     }
   ],
