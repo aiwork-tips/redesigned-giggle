@@ -2,23 +2,12 @@
   "schema_version": 1,
   "source": "publisher_rss",
   "signal_type": "overseas_editorial_product_mention",
-  "generated_at": "2026-12-19T12:42:51.074447+00:00",
+  "generated_at": "2026-12-20T12:49:06.887021+00:00",
   "checked_sources": [
     "Nintendo Life",
     "Time Extension"
   ],
   "failed_sources": [],
-  "articles": [
-    {
-      "id": "time_extension_0",
-      "product_name": "ファミコン",
-      "term": "Nintendo Famicom Japanese game",
-      "article_title": "Third 'Sunsoft Is Back!' Famicom Collection Announced, Inc. The Terminator Game That Never Was",
-      "article_url": "https://www.timeextension.com/news/2026/12/third-sunsoft-is-back-famicom-collection-announced-inc-the-terminator-game-that-never-was",
-      "publisher": "Time Extension",
-      "published_at": "2026-12-17T14:00:00+00:00",
-      "signal_type": "overseas_editorial_product_mention"
-    }
-  ],
+  "articles": [],
   "notice": "Overseas retro-game press RSS mentions; NOT sales or proof of a profitable Japanese export. Follow each original article and verify eBay sold prices."
 }
