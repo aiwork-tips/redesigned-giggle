@@ -2,12 +2,23 @@
   "schema_version": 1,
   "source": "publisher_rss",
   "signal_type": "overseas_editorial_product_mention",
-  "generated_at": "2026-12-20T12:49:06.887021+00:00",
+  "generated_at": "2026-12-21T16:06:47.370174+00:00",
   "checked_sources": [
     "Nintendo Life",
     "Time Extension"
   ],
   "failed_sources": [],
-  "articles": [],
+  "articles": [
+    {
+      "id": "time_extension_0",
+      "product_name": "ゲームボーイ",
+      "term": "Nintendo Game Boy Japanese",
+      "article_title": "Kickstarter Launching Soon for 'anyway', a Game Boy Cartridge That Will Play Your Music Library",
+      "article_url": "https://www.timeextension.com/news/2026/12/kickstarter-launching-soon-for-anyway-a-game-boy-cartridge-that-will-play-your-music-library",
+      "publisher": "Time Extension",
+      "published_at": "2026-12-21T11:45:00+00:00",
+      "signal_type": "overseas_editorial_product_mention"
+    }
+  ],
   "notice": "Overseas retro-game press RSS mentions; NOT sales or proof of a profitable Japanese export. Follow each original article and verify eBay sold prices."
 }
