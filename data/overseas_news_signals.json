@@ -2,23 +2,12 @@
   "schema_version": 1,
   "source": "publisher_rss",
   "signal_type": "overseas_editorial_product_mention",
-  "generated_at": "2026-12-31T14:51:51.576595+00:00",
+  "generated_at": "2027-01-01T15:19:10.423180+00:00",
   "checked_sources": [
     "Nintendo Life",
     "Time Extension"
   ],
   "failed_sources": [],
-  "articles": [
-    {
-      "id": "time_extension_0",
-      "product_name": "NINTENDO64",
-      "term": "Nintendo 64 Japanese",
-      "article_title": "Pay Attention, 007 - VGHF Receives Rare, Unseen Design Notes from N64 Classic GoldenEye 007",
-      "article_url": "https://www.timeextension.com/news/2026/12/pay-attention-007-vghf-receives-rare-unseen-design-notes-from-n64-classic-goldeneye-007",
-      "publisher": "Time Extension",
-      "published_at": "2026-12-28T17:00:00+00:00",
-      "signal_type": "overseas_editorial_product_mention"
-    }
-  ],
+  "articles": [],
   "notice": "Overseas retro-game press RSS mentions; NOT sales or proof of a profitable Japanese export. Follow each original article and verify eBay sold prices."
 }
